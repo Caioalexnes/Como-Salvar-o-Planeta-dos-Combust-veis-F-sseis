@@ -16,3 +16,6 @@ __pycache__/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Dados da IEA (licenca nao comercial; ver README)
+data/WEO2026_Free_Dataset.xlsx

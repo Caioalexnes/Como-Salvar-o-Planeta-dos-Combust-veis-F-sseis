@@ -16,7 +16,7 @@ abstract: >-
   fontes e não de substituição, explica por que o refino do petróleo produz
   combustível mesmo quando o objetivo é plástico e asfalto, e propõe
   diretrizes de política pública. O repositório reúne o texto em LaTeX, os
-  dados e o script da Figura 1.
+  dados e os scripts das figuras e dos cálculos.
 keywords:
   - dióxido de carbono
   - fertilização por CO2
