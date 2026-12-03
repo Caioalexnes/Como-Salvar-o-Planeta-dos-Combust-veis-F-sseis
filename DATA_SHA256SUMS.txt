@@ -1,1 +1,6 @@
 266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76  data/owid-energy-data_2026-11-30.csv
+cb63ec580f07476100ec7306ed0cd23cbc3f7ab6ce1e70d1dec3227886fe8871  data/worldbank_pib_co2_2026-12-01.csv
+5981b45a3851b3a46a152af6c1e7eccfb1f865710ecbf6ef18d7511706a46aa0  data/owid-co2-suecia-islandia_2026-12-01.csv
+
+
+12320fdbe4bd97529dbeb7a8b102dbc63082da5c5ae5c848d0ff4d9c84d0f490  data/worldbank_pib_constante_2026-12-03.csv
