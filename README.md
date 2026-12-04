@@ -13,6 +13,7 @@ Ensaio de Caio A. F. Cunha sobre o papel do dióxido de carbono na biosfera e na
 | `estoque_ppm_temperatura.pdf` e `.png` | Figura 1, gerada por `code/08_figura_estoque_ppm_temperatura.py` |
 | `consumo_energia_exajoules_v2.png` | Figura 2, gerada por `code/01_figura_consumo_energia.py` |
 | `indices_pib_energia_co2.pdf` e `.png` | Figura 3, gerada por `code/07_figura_indices_pib_energia_co2.py` |
+| `rebanho_aquecimento.pdf` e `.png` | Figura 4, gerada por `code/10_figura_rebanho_aquecimento.py` |
 | `suecia_islandia_anatomia_energia_co2.pdf` e `.png` | Figura complementar, fora do texto, gerada por `code/05_figura_suecia_islandia_anatomia.py` |
 
 Para compilar, dentro de `paper/`:
@@ -35,6 +36,7 @@ Pacotes LaTeX usados: `inputenc`, `fontenc`, `babel` (português do Brasil), `lm
 | `07_figura_indices_pib_energia_co2.py` | Gera a Figura 3: PIB real, energia primária e emissões de CO2 em índice (1970 = 100), um painel por entidade, sem eixo duplo. |
 | `08_figura_estoque_ppm_temperatura.py` | Gera a Figura 1: até onde o carbono fóssil pode levar a concentração de CO2 e a temperatura. Não lê dados; usa os parâmetros citados no ensaio. |
 | `09_calculos_corais_nordhaus_iea.py` | Refaz as contas do parágrafo da Figura 1: o ano em que o CO2 chegaria ao limite dos corais e ao ótimo de Nordhaus, no ritmo atual e com a emissão caindo como no cenário de políticas anunciadas da IEA, e a soma das emissões de 2025 a 2050 nos dois cenários da IEA. |
+| `10_figura_rebanho_aquecimento.py` | Gera a Figura 4: quantos bois seriam precisos para a pecuária, sozinha, aquecer o planeta mais 1 °C, e quanta terra e comida esse rebanho exigiria. Não lê dados; usa os números citados no ensaio. |
 
 Requer Python 3 com `matplotlib`, `numpy` e `pandas`; o script 09 usa `openpyxl` para ler o arquivo da IEA. Os scripts de download usam só a biblioteca padrão.
 
@@ -45,6 +47,7 @@ python code/01_figura_consumo_energia.py
 python code/05_figura_suecia_islandia_anatomia.py
 python code/07_figura_indices_pib_energia_co2.py
 python code/08_figura_estoque_ppm_temperatura.py
+python code/10_figura_rebanho_aquecimento.py
 ```
 
 Para refazer as contas citadas no texto:
